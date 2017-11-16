@@ -18,7 +18,7 @@ Similarly, Content service is running on the different local server(IP is 10.0.1
 Then we have to set the env. variable to **'sunbird_learner_service_upstream_url=http://10.0.1.121:5000/'**
 
 **Note**: 
-We have URL mapping for both services.
+We have API mapping for both services.
 If we want to add any new API. we have to follow these steps
 1. Open the file - proxy/localProxy.js
 2. If API related to content service add API in  **ContentUrlMap**, 
