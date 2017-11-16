@@ -5,7 +5,7 @@ If we want to connect portal to the local server. Then we use local proxy.
 ## How we will use:
 Currently portal has two services.
 1. Learner service
-2- Content service
+2. Content service
 If we want to connect learner service to the local server then we have to set the env. variable to
 **sunbird_learner_player_url** = http://localhost:3000/localproxy/learner/.
 Similarly, If we want to connect content service to the local server then we have to set the env. variable to **sunbird_content_player_url** = http://localhost:3000/localproxy/content/.
@@ -20,8 +20,8 @@ Then we have to set the env. variable to **'sunbird_learner_service_upstream_url
 **Note**: 
 We have URL mapping for both services.
 If we want to add any new API. we have to follow these steps
-1- Open the file - proxy/localProxy.js
-2- If API related to content service add API in  **ContentUrlMap**, 
+1. Open the file - proxy/localProxy.js
+2. If API related to content service add API in  **ContentUrlMap**, 
 if API related to learner service add API in **lsUrlMap**.
 
 
