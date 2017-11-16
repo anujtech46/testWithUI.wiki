@@ -1,2 +1,27 @@
 # Local Proxy
-Local proxy is used to connect portal to local services.
+Local proxy is used to connect portal to the local server. Currently portal is connected to the remote server.
+If we want to connect portal to the local server. Then we use local proxy.
+
+## How we will do:
+Currently portal has two services.
+1. Learner service
+2- Content service
+If we want to connect learner service to local server then we have to change **sunbird_learner_player_url** to [Local learner server url](http://localhost:3000/localproxy/learner/)
+Similarly
+If we want to connect content service to local server then we have to change **sunbird_content_player_url** to [Local content server url](http://localhost:3000/localproxy/content/)
+
+**Note**: We assumed that content service and learner service are running on the same server.
+If anyone running on the different server, we have to give that server URL.
+Ex: Suppose learner service is running on different local server(ip is 10.0.1.121).
+We have export **'sunbird_learner_service_upstream_url=http://10.0.1.121:9000/'**
+
+**Note**: We have URL mapping for both service.
+If we add any new API we have to follow these steps
+1- Open the file - proxy/localProxy.js
+2- If API related to content service add API in  **ContentUrlMap**, if API related to learner service add API in **lsUrlMap**.
+
+
+
+
+
+
