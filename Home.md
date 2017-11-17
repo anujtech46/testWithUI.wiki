@@ -1,6 +1,5 @@
 # Local Proxy
-Local proxy is used to connect portal to the local server. Currently portal is connected to the remote server.
-If we want to connect portal to the local server. Then we use local proxy.
+Local proxy is used to connect sunbird portal to the local server. Currently portal is connected to the remote server. If we want to connect portal to the local server. Then we use local proxy.
 
 ## How we will use:
 Currently portal has two services.
