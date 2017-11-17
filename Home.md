@@ -9,7 +9,7 @@ If we want to connect learner service to the local server then we have to set th
 **sunbird_learner_player_url** = http://localhost:3000/localproxy/learner/.
 Similarly, If we want to connect content service to the local server then we have to set the env. variable to **sunbird_content_player_url** = http://localhost:3000/localproxy/content/.
 
-**Note**: Default portal running on 3000 port number. If we running portal on different port number.
+**Note**: Default portal running on 3000 port number. If we are running portal on different port number,
 then **sunbird_learner_player_url** = http://localhost: + (port number) + /localproxy/learner/ and 
 **sunbird_content_player_url** = http://localhost: + (port number) + /localproxy/content/.
 
