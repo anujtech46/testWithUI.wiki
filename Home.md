@@ -12,9 +12,9 @@ Similarly, If we want to connect content service to the local server then we hav
 **Note**: We assumed that content service and learner service are running on the same server.
 If anyone running on the different server, we have to give that server URL.
 Ex: Learner service is running on the different local server(IP is 10.0.1.121).
-Then we have to set the env. variable to **'sunbird_learner_service_upstream_url = http://10.0.1.121:9000/'**
+Then we have to set the env. variable to **sunbird_learner_service_upstream_url** = http://10.0.1.121:9000/
 Similarly, Content service is running on the different local server(IP is 10.0.1.121).
-Then we have to set the env. variable to **'sunbird_learner_service_upstream_url = http://10.0.1.121:5000/'**
+Then we have to set the env. variable to **sunbird_learner_service_upstream_url** = http://10.0.1.121:5000/
 
 **Note**: 
 We have API mapping for both services.
