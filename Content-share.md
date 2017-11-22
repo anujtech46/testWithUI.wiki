@@ -12,5 +12,5 @@ For Unlisted content/course/collection
 * **content**- {{host}}/unlisted/{{hash}}
 * **course**- {{host}}/unlisted/{{hash}}
 * **collection**- {{host}}/unlisted/{{hash}}
-**Note**: hash = base64 of (type + contentId): 
+* **Note**: hash = base64 of (type + contentId): 
 type may be course, collection or content
